@@ -25,8 +25,8 @@ jobs:
             INSTALL_METHOD: 'runfile'
             GGML_HIP_UMA: 'ON'
             GGML_HIP_ROCWMMA_FATTN: 'OFF'
-          - ROCM_VER: '10.1.0'
-            ROCM_INSTALLER_URL: https://stable.repo.amd.com/rocm/core/linux-installers/rocm-installer-10.1.0-5.run
+          - ROCM_VER: '10.2.0'
+            ROCM_INSTALLER_URL: https://stable.repo.amd.com/rocm/core/linux-installers/rocm-installer-10.2.0-5.run
             INSTALL_METHOD: 'runfile'
             GGML_HIP_UMA: 'ON'
             GGML_HIP_ROCWMMA_FATTN: 'OFF'
