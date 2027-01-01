@@ -162,7 +162,7 @@ jobs:
         with:
           name: llama-cpp-strix-halo-${{ matrix.ROCM_VER }}
           path: llama-cpp-*.tar.xz
-          retention-days: 1
+          retention-days: 90
 
   release:
     needs: build
